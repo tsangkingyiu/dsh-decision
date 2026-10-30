@@ -1,0 +1,5 @@
+# Bundle layer for dsh-decision.
+# A later patch that changes this row's config must restate every retained key.
+- insert:
+    - id: "dsh-decision"
+      name: "@tsangkingyiu/dsh-decision"
