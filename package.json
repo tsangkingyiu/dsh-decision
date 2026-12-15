@@ -25,7 +25,6 @@
     "build": "tsc -p tsconfig.json",
     "typecheck": "tsc -p tsconfig.json --noEmit",
     "check": "npm run typecheck",
-    "prepare": "npm run build",
     "prepack": "npm run check"
   },
   "dsh": {
